@@ -5,10 +5,6 @@ updates:
   schedule:
     interval: "daily"
 - package-ecosystem: "github-actions"
-  directory: "/.github/actions/build-push"
-  schedule:
-    interval: "daily"
-- package-ecosystem: "github-actions"
   directory: "/.github/actions/deploy-helm-chart"
   schedule:
     interval: "daily"
